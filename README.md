@@ -75,8 +75,8 @@ $ go install github.com/goccy/bigquery-emulator/cmd/bigquery-emulator@latest
 The DuckDB backend is wired through `replace` directives a module-path install cannot reach. To get it, either build from a checkout (`git clone https://github.com/esilver/bigquery-emulator && cd bigquery-emulator && go build ./cmd/...`), or, to import this fork from your own module, keep the `github.com/goccy/...` import paths and add the same two redirects this repo's `go.mod` uses:
 
 ```
-replace github.com/goccy/googlesqlite => github.com/esilver/googlesql-duckdb v0.0.0-20261125172425-0a3b328bee58
-replace github.com/goccy/go-googlesql => github.com/esilver/go-googlesql v0.2.4-finalizer.1.0.20260611225755-12b653e5f488
+replace github.com/goccy/googlesqlite => github.com/esilver/googlesql-duckdb v0.2.4-0.20261125172425-2d7dc76cb688
+replace github.com/goccy/go-googlesql => github.com/esilver/go-googlesql v0.2.4-finalizer.1.0.20260611225755-3bdff21371a3
 ```
 
 These pins advance over time, so match them to the `go.mod` in the checkout you build against.
